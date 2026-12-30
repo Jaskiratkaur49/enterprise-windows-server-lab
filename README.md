@@ -29,6 +29,7 @@ disaster recovery and PowerShell automation.
 - RAM: 32 GB
 - Storage: 1 TB+
 - Server OS: Windows Server 2022
+- Virtualization Platform: Oracle VirtualBox
 
 ## Project Status
 
