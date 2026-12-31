@@ -31,9 +31,15 @@ disaster recovery and PowerShell automation.
 - Server OS: Windows Server 2022
 - Virtualization Platform: Oracle VirtualBox
 
-## Project Status
+## Project Implementation Roadmap
 
-Work in progress — infrastructure planning and lab preparation.
-
-This repository will be updated progressively as each
-component is implemented, configured and tested.
+| Phase | Implementation | Status |
+|---|---|---|
+| 01 | [Active Directory & DNS](phase-01-active-directory/README.md) | Deployed |
+| 02 | Organizational Units, Users & Groups | Planned |
+| 03 | Windows Client Domain Integration | Planned |
+| 04 | DHCP Services | Planned |
+| 05 | Group Policy Management | Planned |
+| 06 | File Services & Access Control | Planned |
+| 07 | Replication & Redundancy | Planned |
+| 08 | Backup & Disaster Recovery | Planned |
