@@ -36,6 +36,15 @@ foundation of an enterprise infrastructure.
 - [AD DS Deployment Script](scripts/01-Deploy-ADDS.ps1)
 - [AD DS Validation Script](scripts/02-Validate-ADDS.ps1)
 
+## Implementation Evidence
+
+| Screenshot | Description |
+|---|---|
+| [Network Configuration](screenshots/01-network.png) | Static IP and DNS settings |
+| [Active Directory](screenshots/02-active-directory.png) | Domain and Domain Controller |
+| [DNS Configuration](screenshots/03-dns.png) | AD-integrated DNS zones |
+| [Validation](screenshots/04-validation.png) | Domain Controller diagnostics |
+
 ## Skills Demonstrated
 
 - Windows Server Administration
